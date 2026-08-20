@@ -29,7 +29,6 @@ The project was developed as part of my internship work using **Visual Studio Co
 
 ## Project Workflow
 
-```text
 Employee Dataset
        ↓
 Data Cleaning & Preparation
@@ -44,20 +43,71 @@ Data Visualization
        ↓
 Business Insights
 
+Features
+1. Data Cleaning & Preprocessing
+
+The raw employee dataset was prepared using Python and Pandas before performing the analysis.
+
+The preprocessing workflow includes:
+
+Inspecting the dataset
+Identifying missing and inconsistent values
+Cleaning raw employee records
+Transforming relevant attributes
+Structuring the data for analysis
+Preparing data for visualization
+2. Employee Productivity Analysis
+
+The project analyzes different employee-related attributes to understand productivity and performance patterns.
+
+The analysis focuses on:
+
+Work hours
+Compensation
+Satisfaction ratings
+Productivity indicators
+Employee performance patterns
+3. Exploratory Data Analysis
+
+Exploratory Data Analysis was performed to identify relationships and patterns within the employee dataset.
+
+The analysis helps understand how different employee attributes relate to productivity and overall performance.
+
+4. Data Visualization
+
+Matplotlib was used to create charts and visualizations for communicating the analysis.
+
+The visualizations help identify:
+
+Productivity trends
+Performance patterns
+Work-hour patterns
+Satisfaction-related trends
+Areas of lower productivity
+5. HR Insights
+
+The analysis provides insights that can help HR teams understand workforce performance and identify areas requiring additional attention.
+
+Potential areas include:
+
+Employee performance
+Training requirements
+Productivity improvement
+Workforce analysis
+Employee satisfaction
+
 git clone https://github.com/Kanak2004/Employee-Productivity-Analyzer.git
 cd Employee-Productivity-Analyzer
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 
+
+
 Author
-
 Kanak Maghnani
-
 B.Tech Computer Engineering | Minor in Data Science
-
 D. Y. Patil's Ramrao Adik Institute of Technology
-
 Navi Mumbai, India
 
-LinkedIn • GitHub
+LinkedIn [https://www.linkedin.com/in/kanak-maghnani/]
